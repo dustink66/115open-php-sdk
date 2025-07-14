@@ -1,0 +1,27 @@
+{
+    "name": "dustink66/115open-php-sdk",
+    "description": "115开放平台 PHP SDK，支持设备码授权、二维码轮询、access_token获取/刷新、用户信息等。中英文注释，单元测试，CI集成。115 Open Platform PHP SDK with device code auth, QR polling, token, user info, tests, CI.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "尘墨成 (dustink)",
+            "email": "dustink@qq.com",
+            "homepage": "https://github.com/dustink66"
+        }
+    ],
+    "require": {
+        "php": ">=7.2",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Open115\\": "src/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
